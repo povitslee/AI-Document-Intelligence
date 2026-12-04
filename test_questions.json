@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is data analytics?",
+    "keywords": ["data"],
+    "source": "R_Programming_5_Unit_Last_Minute_Cheat_Sheet-1.docx",
+    "answerable": true
+  },
+  {
+    "question": "What is descriptive statistics?",
+    "keywords": ["summarize"],
+    "source": "R_Programming_5_Unit_Last_Minute_Cheat_Sheet-1.docx",
+    "answerable": true
+  },
+  {
+    "question": "Who won the 2011 cricket World Cup?",
+    "keywords": [],
+    "source": "R_Programming_5_Unit_Last_Minute_Cheat_Sheet-1.docx",
+    "answerable": false
+  },
+  {
+    "question": "What is predictive analysis?",
+    "keywords": ["historical"],
+    "source": "R_Programming_5_Unit_Last_Minute_Cheat_Sheet-1.docx",
+    "answerable": true
+  },
+  {
+    "question": "What is a vector in R?",
+    "keywords": ["vector"],
+    "source": "R_Programming_5_Unit_Last_Minute_Cheat_Sheet-1.docx",
+    "answerable": true
+  },
+  {
+    "question": "What is the difference between classification and regression?",
+    "keywords": ["classification"],
+    "source": "R_Programming_5_Unit_Last_Minute_Cheat_Sheet-1.docx",
+    "answerable": true
+  },
+  {
+    "question": "What is the difference between parametric and non-parametric models?",
+    "keywords": [],
+    "source": "R_Programming_5_Unit_Last_Minute_Cheat_Sheet-1.docx",
+    "answerable": false
+  },
+  {
+    "question": "What is the difference between a population and a sample?",
+    "keywords": [],
+    "source": "R_Programming_5_Unit_Last_Minute_Cheat_Sheet-1.docx",
+    "answerable": false
+  },
+  {
+    "question": "What is the difference between a hypothesis and a theory?",
+    "keywords": [],
+    "source": "R_Programming_5_Unit_Last_Minute_Cheat_Sheet-1.docx",
+    "answerable": false
+  },
+  {
+    "question": "What are some important R functions?",
+    "keywords": ["sum"],
+    "source": "R_Programming_5_Unit_Last_Minute_Cheat_Sheet-1.docx",
+    "answerable": true
+  },
+  {
+    "question": "who won the ellections?",
+    "keywords": [],
+    "source": "R_Programming_5_Unit_Last_Minute_Cheat_Sheet-1.docx",
+    "answerable": false
+  },
+  {
+    "question": "What is doomsday?",
+    "keywords": [],
+    "source": "R_Programming_5_Unit_Last_Minute_Cheat_Sheet-1.docx",
+    "answerable": false
+  }
+]
